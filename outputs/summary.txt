@@ -1,0 +1,10 @@
+Threat Intelligence Scrape Summary
+Source: sample_advisory_page.html (offline demo)
+Collected: 2026-12-08 06:45 UTC
+
+Headlines found: 5
+CVE: 4
+Domain: 3
+IPv4: 3
+MD5: 2
+SHA256: 1

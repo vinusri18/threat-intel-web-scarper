@@ -1,0 +1,14 @@
+type,value,source,collected_at
+CVE,CVE-2024-3400,sample_advisory_page.html (offline demo),2026-12-08 06:45 UTC
+CVE,CVE-2024-21412,sample_advisory_page.html (offline demo),2026-12-08 06:45 UTC
+CVE,CVE-2023-34362,sample_advisory_page.html (offline demo),2026-12-08 06:45 UTC
+CVE,CVE-2023-4966,sample_advisory_page.html (offline demo),2026-12-08 06:45 UTC
+IPv4,198[.]51[.]100[.]7,sample_advisory_page.html (offline demo),2026-12-08 06:45 UTC
+IPv4,192[.]0[.]2[.]88,sample_advisory_page.html (offline demo),2026-12-08 06:45 UTC
+IPv4,203[.]0[.]113[.]45,sample_advisory_page.html (offline demo),2026-12-08 06:45 UTC
+SHA256,9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08,sample_advisory_page.html (offline demo),2026-12-08 06:45 UTC
+MD5,44d88612fea8a8f36de82e1278abb02f,sample_advisory_page.html (offline demo),2026-12-08 06:45 UTC
+MD5,5d41402abc4b2a76b9719d911017c592,sample_advisory_page.html (offline demo),2026-12-08 06:45 UTC
+Domain,files-share[.]example[.]com,sample_advisory_page.html (offline demo),2026-12-08 06:45 UTC
+Domain,malicious-update[.]example[.]net,sample_advisory_page.html (offline demo),2026-12-08 06:45 UTC
+Domain,login-verify[.]example[.]org,sample_advisory_page.html (offline demo),2026-12-08 06:45 UTC

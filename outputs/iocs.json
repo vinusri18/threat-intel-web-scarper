@@ -1,0 +1,106 @@
+{
+  "source": "sample_advisory_page.html (offline demo)",
+  "collected_at": "2026-12-08 06:45 UTC",
+  "headlines": [
+    {
+      "title": "Critical remote code execution in VPN gateway",
+      "link": "https://example.com/advisories/vpn-gateway-rce"
+    },
+    {
+      "title": "Phishing campaign targets finance teams",
+      "link": "https://example.com/advisories/phishing-campaign"
+    },
+    {
+      "title": "Ransomware group adds new extortion tactics",
+      "link": "https://example.com/advisories/ransomware-update"
+    },
+    {
+      "title": "Patch Tuesday roundup",
+      "link": "https://example.com/news/patch-tuesday"
+    },
+    {
+      "title": "Zero-day fixed in popular browser",
+      "link": "https://example.com/news/zero-day-browser"
+    }
+  ],
+  "iocs": [
+    {
+      "type": "CVE",
+      "value": "CVE-2024-3400",
+      "source": "sample_advisory_page.html (offline demo)",
+      "collected_at": "2026-12-08 06:45 UTC"
+    },
+    {
+      "type": "CVE",
+      "value": "CVE-2024-21412",
+      "source": "sample_advisory_page.html (offline demo)",
+      "collected_at": "2026-12-08 06:45 UTC"
+    },
+    {
+      "type": "CVE",
+      "value": "CVE-2023-34362",
+      "source": "sample_advisory_page.html (offline demo)",
+      "collected_at": "2026-12-08 06:45 UTC"
+    },
+    {
+      "type": "CVE",
+      "value": "CVE-2023-4966",
+      "source": "sample_advisory_page.html (offline demo)",
+      "collected_at": "2026-12-08 06:45 UTC"
+    },
+    {
+      "type": "IPv4",
+      "value": "198[.]51[.]100[.]7",
+      "source": "sample_advisory_page.html (offline demo)",
+      "collected_at": "2026-12-08 06:45 UTC"
+    },
+    {
+      "type": "IPv4",
+      "value": "192[.]0[.]2[.]88",
+      "source": "sample_advisory_page.html (offline demo)",
+      "collected_at": "2026-12-08 06:45 UTC"
+    },
+    {
+      "type": "IPv4",
+      "value": "203[.]0[.]113[.]45",
+      "source": "sample_advisory_page.html (offline demo)",
+      "collected_at": "2026-12-08 06:45 UTC"
+    },
+    {
+      "type": "SHA256",
+      "value": "9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08",
+      "source": "sample_advisory_page.html (offline demo)",
+      "collected_at": "2026-12-08 06:45 UTC"
+    },
+    {
+      "type": "MD5",
+      "value": "44d88612fea8a8f36de82e1278abb02f",
+      "source": "sample_advisory_page.html (offline demo)",
+      "collected_at": "2026-12-08 06:45 UTC"
+    },
+    {
+      "type": "MD5",
+      "value": "5d41402abc4b2a76b9719d911017c592",
+      "source": "sample_advisory_page.html (offline demo)",
+      "collected_at": "2026-12-08 06:45 UTC"
+    },
+    {
+      "type": "Domain",
+      "value": "files-share[.]example[.]com",
+      "source": "sample_advisory_page.html (offline demo)",
+      "collected_at": "2026-12-08 06:45 UTC"
+    },
+    {
+      "type": "Domain",
+      "value": "malicious-update[.]example[.]net",
+      "source": "sample_advisory_page.html (offline demo)",
+      "collected_at": "2026-12-08 06:45 UTC"
+    },
+    {
+      "type": "Domain",
+      "value": "login-verify[.]example[.]org",
+      "source": "sample_advisory_page.html (offline demo)",
+      "collected_at": "2026-12-08 06:45 UTC"
+    }
+  ]
+}
